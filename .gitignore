@@ -1,1 +1,20 @@
-git add .gitignore
+# Java compiled files
+*.class
+
+# Java build directories
+target/
+build/
+out/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Personal Java practice files (local only)
+CLASS/
+
+# Generated output from Lab 58-60
+02-Lab-Practicals/Lab-58-60/students.txt
